@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#133e37">
+<title>校务通 · 山东理工大学校园智能助手</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/assets/icons.js" defer></script><script src="/app.js" type="module"></script>
+</head>
+<body>
+<a class="skip" href="#content">跳至主要内容</a>
+<button id="shade" aria-label="关闭导航" hidden></button>
+<aside id="side">
+  <div class="brand"><div class="brandmark"><i data-lucide="book-open"></i><b>✦</b></div><div><strong>校务通</strong><small>CAMPUS COPILOT</small></div></div>
+  <button class="newchat" data-action="new"><i data-lucide="plus"></i> 新建对话</button>
+  <div class="side-label">工作空间</div>
+  <nav id="nav"></nav>
+  <div class="history-head"><span class="side-label">最近对话</span><button title="查看全部对话" aria-label="查看全部对话" data-nav="history"><i data-lucide="history"></i></button></div>
+  <div id="history"></div>
+  <div class="schoolfoot"><i data-lucide="landmark"></i><div><strong>山东理工大学</strong><small>Shandong University of Technology</small></div></div>
+</aside>
+<main>
+<header><div class="bread"><button id="menubtn" aria-label="展开导航"><i data-lucide="menu"></i></button><i class="desktop" data-lucide="panels-top-left"></i><span>工作空间</span><b>/</b><strong id="current">智能问答</strong></div><div class="topright"><span id="today"></span><i class="divider"></i><span class="avatar"><i data-lucide="user-round"></i></span><span>访客</span></div></header>
+<div id="content" tabindex="-1"><p>正在读取校园知识库…</p></div>
+</main>
+<dialog id="dialog"><div id="dialogbody"></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>

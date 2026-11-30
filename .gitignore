@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+*.url
+.herenow/
+/发布版/
+/校务通-网站发布包.zip
+/校务通-Windows分享版.zip
